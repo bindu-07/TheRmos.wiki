@@ -1,0 +1,2 @@
+Welcome to the TheRmos wiki!
+![](file:///C:/Users/bindu%20hite/Downloads/Screenshot_2021![splash page](file:///C:/Users/bindu%20hite/Downloads/Screenshot_2021-07-02-19-35-29-794_com.binduhait.vermiculigame.jpg)-07-02-19-36-18-380_com.binduhait.vermiculigame.jpg)
